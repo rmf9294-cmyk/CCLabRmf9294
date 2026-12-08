@@ -127,6 +127,9 @@ function drawHome() {
   if (typedText.length > 0) { fill(255); text(typedText, 256, 326); }
   else { fill(110); text("enter an object from the time capsule", 256, 326); }
   searchButton.show(false);
+  // hint text under the search box
+  noStroke(); fill(130); textAlign(CENTER, CENTER); textSize(16);
+  text("try: Cd · Earphones · Letter", 490, 374);
   for (let i = 0; i < 3; i++) if (partsRestored[i]) iconButtons[i].show(false);
   if (restored == 3) diaryButton.show(true);
   fill(150); textAlign(RIGHT, CENTER); textSize(16);
